@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/container"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Hero Image -->
+        <ImageView
+            android:id="@+id/imageHero"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_launcher_foreground"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Hero Name -->
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hero Name"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Powerstats -->
+        <TextView android:id="@+id/tvIntelligence"
+            style="@style/StatStyle" android:text="Intelligence: 100"/>
+
+        <TextView android:id="@+id/tvStrength"
+            style="@style/StatStyle" android:text="Strength: 80"/>
+
+        <TextView android:id="@+id/tvSpeed"
+            style="@style/StatStyle" android:text="Speed: 70"/>
+
+        <TextView android:id="@+id/tvDurability"
+            style="@style/StatStyle" android:text="Durability: 95"/>
+
+        <TextView android:id="@+id/tvPower"
+            style="@style/StatStyle" android:text="Power: 100"/>
+
+        <TextView android:id="@+id/tvCombat"
+            style="@style/StatStyle" android:text="Combat: 85"/>
+
+        <!-- Appearance -->
+        <TextView android:id="@+id/tvGender"
+            style="@style/StatStyle" android:text="Gender: Male"/>
+
+        <TextView android:id="@+id/tvRace"
+            style="@style/StatStyle" android:text="Race: God"/>
+
+        <TextView android:id="@+id/tvHeight"
+            style="@style/StatStyle" android:text="Height: 6'9 - 206 cm"/>
+
+        <TextView android:id="@+id/tvWeight"
+            style="@style/StatStyle" android:text="Weight: 650 lb - 293 kg"/>
+
+    </LinearLayout>
+</ScrollView>
